@@ -6,7 +6,7 @@
   },
   "license": "MPL-2.0",
   "devDependencies": {
-    "stylelint-test-rule-node": "0.4.0"
+    "stylelint-test-rule-node": "2.0.0"
   },
   "private": true
 }
