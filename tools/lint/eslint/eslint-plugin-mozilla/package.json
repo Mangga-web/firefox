@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "eslint": "8.57.1",
-    "mocha": "10.8.2"
+    "mocha": "12.0.3"
   },
   "peerDependencies": {
     "@microsoft/eslint-plugin-sdl": "^0.2.2 || ^1.0.0",
